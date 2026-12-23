@@ -1,16 +1,2 @@
-OPENLAB SYSTEMS MULTI-PAGE WEBSITE
-
-Upload all HTML files, style.css and site.js to the ROOT of your GitHub Pages repository. Keep your existing logo.png in the same directory.
-
-GitHub Pages: Settings > Pages > Deploy from a branch > main / (root).
-
-Edit the placeholder YOUR-EMAIL@example.com in contact.html before publishing.
-
-Product pages use photograph placeholders until actual system photos are available.
-
-All navigation uses relative links, so the site works at https://magbbbgroup.github.io/openlab-systems/ and locally.
-
-No frameworks or build steps are required. The optional Google Fonts stylesheet uses the internet; system font fallback works offline.
-
-
-NEW: Six original SVG concept illustrations are in illustrations/. Each product page uses its matching drawing. They are editable vector files and deliberately schematic, not verified engineering plans.
+Upload all website files to the GitHub repository root. Keep existing logo.png and contact details.
+Media: upload JPG/MP4 files into media/<product>/, then edit media-config.js. Example for behaviourcam: "image": "media/behaviourcam/main.jpg", "photos": ["media/behaviourcam/photo-1.jpg"], "videos": ["media/behaviourcam/video.mp4"]. Empty entries hide optional media; existing illustrations remain. MothTrap existing photos are retained; main image appears in gallery if no illustration exists. No videos are bundled. Large videos may need external hosting; GitHub limits individual files to 100 MiB and browser uploads to 25 MiB. Use direct playable HTTPS URLs if externally hosted.
