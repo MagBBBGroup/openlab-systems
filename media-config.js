@@ -11,9 +11,9 @@ window.OPENLAB_MEDIA = {
     "videos": []
   },
   "insect-activity-monitor": {
-    "image": "",
+    "image": "media/insect-activity-monitor/main.jpg",
     "photos": [],
-    "videos": []
+    "videos": ["media/insect-activity-monitor/video.mp4"]
   },
   "camera-trap": {
     "image": "",
