@@ -33,7 +33,7 @@ window.OPENLAB_MEDIA = {
   "drosovam": {
     "image": "media/drosovam/main.jpg",
     "photos": [],
-    "videos": ["media/drosovam/main.jpg"]
+    "videos": ["media/drosovam/video.mp4"]
   },
   "sensorgnome": {
     "image": "",
