@@ -1,7 +1,7 @@
 // Set image, photos and videos to actual uploaded relative file paths.
 window.OPENLAB_MEDIA = {
   "behaviourcam": {
-    "image": "",
+    "image": "media/behaviourcam/main.jpg",
     "photos": [],
     "videos": []
   },
