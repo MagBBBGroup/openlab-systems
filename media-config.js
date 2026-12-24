@@ -3,7 +3,7 @@ window.OPENLAB_MEDIA = {
   "behaviourcam": {
     "image": "media/behaviourcam/main.jpg",
     "photos": [],
-    "videos": []
+    "videos": ["media/behaviourcam/video.mp4"]
   },
   "custom-setups": {
     "image": "",
